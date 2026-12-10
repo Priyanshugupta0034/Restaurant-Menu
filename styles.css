@@ -1,0 +1,149 @@
+/* @media (min-width: 576px) {
+   
+}
+
+@media (min-width: 992px) {
+    
+} */
+
+
+/* General styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Navbar */
+.navbar {
+    padding: 15px;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#search-input {
+    max-width: 220px;
+}
+
+/* Video section */
+.video-section {
+    height: 400px;
+    position: relative;
+    overflow: hidden;
+}
+
+.video-section video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.video-content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.video-content h1 {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+/* Category buttons */
+#category-filters .nav-link {
+    color: #333;
+    margin: 5px;
+    cursor: pointer;
+}
+
+#category-filters .nav-link.active {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Menu cards */
+.menu-item {
+    display: flex;
+}
+
+.menu-item .card {
+    width: 100%;
+    transition: transform 0.3s ease;
+}
+
+.menu-item .card:hover {
+    transform: translateY(-5px);
+}
+
+.menu-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Tablet */
+@media (min-width: 576px) and (max-width: 991px) {
+
+    .video-section {
+        height: 300px;
+    }
+
+    .video-content h1 {
+        font-size: 32px;
+    }
+
+}
+
+/* Desktop */
+@media (min-width: 992px) {
+
+    .video-section {
+        height: 400px;
+    }
+
+}
+
+/* Mobile */
+@media (max-width: 575px) {
+
+    .video-section {
+        height: 250px;
+    }
+
+    .video-content h1 {
+        font-size: 26px;
+    }
+
+    .video-content p {
+        font-size: 14px;
+    }
+
+    #search-input {
+        max-width: 100%;
+        margin-top: 10px;
+    }
+
+    #category-filters {
+        flex-wrap: wrap;
+    }
+
+    #category-filters .nav-link {
+        margin: 3px;
+    }
+
+}
